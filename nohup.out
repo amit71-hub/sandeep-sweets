@@ -1,0 +1,82 @@
+Watching for file changes with StatReloader
+Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/utils/deprecation.py", line 441, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/http/request.py", line 210, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+[13/Dec/2026 08:27:35] "GET / HTTP/1.1" 400 64634
+Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/utils/deprecation.py", line 441, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/http/request.py", line 210, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+[13/Dec/2026 08:27:35] "GET /favicon.ico HTTP/1.1" 400 64554
+Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/utils/deprecation.py", line 441, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/http/request.py", line 210, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+[13/Dec/2026 08:27:36] "GET / HTTP/1.1" 400 64634
+Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/core/handlers/exception.py", line 56, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/utils/deprecation.py", line 441, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/sweetshop/venv/lib64/python3.12/site-packages/django/http/request.py", line 210, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '192.168.0.107:8000'. You may need to add '192.168.0.107' to ALLOWED_HOSTS.
+[13/Dec/2026 08:27:36] "GET /favicon.ico HTTP/1.1" 400 64554
+Performing system checks...
+
+System check identified no issues (0 silenced).
+December 13, 2026 - 08:27:31
+Django version 6.1.4, using settings 'config.settings'
+Starting WSGI development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.1/howto/deployment/
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+December 13, 2026 - 08:28:03
+Django version 6.1.4, using settings 'config.settings'
+Starting WSGI development server at http://0.0.0.0:8000/
+Quit the server with CONTROL-C.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.1/howto/deployment/
